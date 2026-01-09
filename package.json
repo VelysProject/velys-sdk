@@ -1,0 +1,15 @@
+{
+  "name": "velys-monorepo",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "build:program": "anchor build",
+    "test": "anchor test",
+    "sdk:build": "cd app-sdk && npm run build",
+    "scripts:run": "ts-node ./scripts/src/01_initialize.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^18.0.0",
+    "ts-node": "^10.9.1"
+  }
+}

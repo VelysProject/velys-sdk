@@ -1,0 +1,9 @@
+[programs.localnet]
+velys = "3uLmAMcYNZGunWQCUTFjNQwmBDaXgYk9xGN7bNgX3XCy"
+
+[provider]
+cluster = "localnet"
+wallet = "~/.config/solana/id.json"
+
+[registry]
+# empty for local development

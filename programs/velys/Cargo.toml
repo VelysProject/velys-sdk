@@ -1,0 +1,12 @@
+[package]
+name = "velys"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+anchor-lang = { version = "0.34.0", features = ["init-if-needed"] }
+anchor-spl = "0.34.0"
+solana-program = "1.14.19"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
